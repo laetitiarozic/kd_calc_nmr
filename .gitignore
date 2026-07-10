@@ -181,7 +181,7 @@ cython_debug/
 .cursorindexingignore
 
 # Custom rules for data analysis workflow
-input_data/
+input/
 results/
 *.xlsx
 *.png
